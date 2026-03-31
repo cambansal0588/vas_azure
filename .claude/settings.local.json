@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:\\\\Users\\\\mohit.k.bansal\\\\Downloads\\\\Azure Cloud Assessment\\\\cloud-platform-app/.goals\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\mohit.k.bansal\\\\Downloads\\\\Azure Cloud Assessment\\\\cloud-platform-app/docs\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\mohit.k.bansal\\\\Downloads\\\\Azure Cloud Assessment\\\\cloud-platform-app/knowledge-base/standards\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\mohit.k.bansal\\\\Downloads\\\\Azure Cloud Assessment\\\\cloud-platform-app/knowledge-base/templates\")",
+      "Bash(mkdir -p \"c:\\\\Users\\\\mohit.k.bansal\\\\Downloads\\\\Azure Cloud Assessment\\\\cloud-platform-app/src/app\")",
+      "Bash(npm --version)",
+      "Bash(psql --version)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(npx create-next-app@latest webapp --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(npx prisma:*)",
+      "Bash(npx shadcn@latest init --defaults --yes)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "Bash(node -e \":*)"
+    ]
+  }
+}

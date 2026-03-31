@@ -1,0 +1,79 @@
+# .gitignore - Version Control Template
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+.env
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project-specific (customize as needed)
+.env.local
+secrets/
+*.key
+*.pem
+node_modules/
+dist/
+build/
+
+# Keep these (documentation & structure)
+!docs/
+!examples/
+!prompts/
+!context/
+!CLAUDE-CONTEXT.md
+!README.md
+!QUICKSTART.md
+!BEST-PRACTICES.md
+!STRUCTURE-REFERENCE.md
